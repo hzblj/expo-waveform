@@ -1,5 +1,11 @@
 # @hzblj/expo-waveform
 
+## 0.4.1
+
+### Patch Changes
+
+- [`6c20948`](https://github.com/hzblj/expo-waveform/commit/6c20948148a8f70059c4121c8c96ee2e952b4e08) Thanks [@hzblj](https://github.com/hzblj)! - The iOS module builds with Xcode 26.5, EAS's default iOS image: a bar's height in `Bars.heights` no longer shares its name with `Bars.level`, which Xcode 26.5 read as calling the number being declared.
+
 ## 0.4.0
 
 ### Minor Changes
