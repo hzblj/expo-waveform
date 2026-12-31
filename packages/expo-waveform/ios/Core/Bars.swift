@@ -41,9 +41,9 @@ public enum Bars {
         for sample in start..<end {
           peak = max(peak, samples[sample])
         }
-        let level = scale.map { level(peak, scale: $0, noiseFloor: noiseFloor) } ?? min(1, max(0, peak))
-        bars[index] = level
-        loudest = max(loudest, level)
+        let height = scale.map { level(peak, scale: $0, noiseFloor: noiseFloor) } ?? min(1, max(0, peak))
+        bars[index] = height
+        loudest = max(loudest, height)
       }
     }
 
